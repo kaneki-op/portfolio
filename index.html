@@ -1,295 +1,365 @@
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Yomogi&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Outfit:wght@100..900&family=Playwrite+CA:wght@100..400&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Outfit:wght@100..900&family=Playwrite+CA:wght@100..400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>Prakash Man | Full-Stack Developer Portfolio</title>
+  <meta name="title" content="Prakash Man | Full-Stack Developer Portfolio">
+  <meta name="description"
+    content="Portfolio of Prakash Man, an aspiring Full-Stack Developer and BCA student passionate about building interactive, impactful projects using MERN Stack, Python, and SQL.">
+  <meta name="keywords"
+    content="Prakash Man, Web Developer, Full-Stack Developer, MERN Stack, React, Node.js, Portfolio, BCA Student">
+  <meta name="author" content="Prakash Man">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prakash Man | Full-Stack Developer Portfolio">
+  <meta property="og:description"
+    content="Portfolio of Prakash Man, an aspiring Full-Stack Developer and BCA student passionate about building interactive, impactful projects.">
+  <meta property="og:image" content="images/cropped_circle_image (1).png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Prakash Man | Full-Stack Developer Portfolio">
+  <meta property="twitter:description"
+    content="Portfolio of Prakash Man, an aspiring Full-Stack Developer and BCA student passionate about building interactive, impactful projects.">
+  <meta property="twitter:image" content="images/cropped_circle_image (1).png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Fonts (Optimized to load only Poppins & Josefin Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
+  <!-- Ambient background glow elements -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
   <div class="container">
     <!-- Left Navbar -->
     <nav class="sidebar">
       <ul>
-        <li title="Home"><a href="#home"><img src="images/home.png" alt="home icon"><span>Home</span></a></li>
-        <li title="About"><a href="#about"><img src="images/about.png" alt="about me icon"><span>About</span></a></li>
-        <li title="Projects"><a href="#projects"><img src="images/projects.png" alt="projects icon"><span>Projects</span></a></li>
-        <li title="Certificate"><a href="#certificate"><img src="images/certificate.png" alt="certificate icon"><span>Certificate</span></a></li>
-        <li title="Contact"><a href="#contact"><img src="images/contact.png" alt="contact icon"><span>Contact</span></a></li>
+        <li title="Home"><a href="#home"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+        <li title="About"><a href="#about"><i class="fa-solid fa-user"></i><span>About</span></a></li>
+        <li title="Projects"><a href="#projects"><i class="fa-solid fa-briefcase"></i><span>Projects</span></a></li>
+        <li title="Certificate"><a href="#certificate"><i class="fa-solid fa-award"></i><span>Certificates</span></a>
+        </li>
+        <li title="Contact"><a href="#contact"><i class="fa-solid fa-paper-plane"></i><span>Contact</span></a></li>
       </ul>
     </nav>
 
-    <!-- Main Content -->
-    <main class="content">
-      <div class="content-header" id="home">
-        <h1>Prakash Man</h1>
-        <a href="https://github.com/kaneki-op" target="_blank"><img src="images/github.png" alt="github logo" width="40px"></a>
-      </div>
-      <hr>
-      <h2>Hi, I'm <span class="highlight">Prakash Man</span></h2>
-      <br>
-      <h3>Aspiring Full-Stack Developer | BCA Student | Problem Solver  <br> I love truning ideas into interactive,
-        impactful projects - from concept to launch.
-      </h3>
-      <img src="images/cropped_circle_image (1).png" alt="Prakash Man" class="profile-img" />
-    </main>
-  </div>
-  <div class="line"></div>
-<section class="about" id="about">
-  <div class="about-box">
-    <h2>About Me</h2>
-    <p>I’m a BCA student and aspiring web developer who enjoys turning ideas into reality with code. Currently, I’m exploring full-stack development — building projects with HTML, CSS, JavaScript, React, and Node.js.
-       I love learning by creating, and I’m especially interested in solving real-world problems through technology.
-    </p>
-    <p>Beyond coding, I’m passionate about continuous learning and creativity — I see every project as an opportunity to grow and push my limits.
-       My goal is to build meaningful digital experiences that are not only functional but also user-friendly.
-    </p>
-    <p>
-      Outside of tech, I’m an active sports enthusiast. Playing sports keeps me disciplined, improves my teamwork, 
-      and fuels the same drive I bring into coding projects.
-    </p>
-    <div class="skills">
-  <h2>Languages & Technologies</h2>
-  <br>
-  <div class="skills-list">
-    <i class="fab fa-html5" title="HTML5"></i>
-    <i class="fab fa-css3-alt" title="CSS3"></i>
-    <i class="fab fa-js" title="JavaScript"></i>
-    <i class="fab fa-react" title="React"></i>
-    <img src="https://www.svgrepo.com/show/374118/tailwind.svg" alt="Tailwind" title="Tailwind CSS" class="icon">
-    <i class="fab fa-node-js" title="Node.js"></i>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" title="Express.js" class="icon">
-    <i class="fas fa-database" title="SQL / Databases"></i>
-    <img src="https://cdn.worldvectorlogo.com/logos/postman.svg" alt="Postman" title="Postman" class="icon">
-    <i class="fab fa-python" title="Python"></i>
-    <i class="fab fa-git-alt" title="Git"></i>
-    <i class="fab fa-github" title="GitHub"></i>
-    <img src="images/vercel.svg" alt="Vercel" title="Vercel" class="icon">
-    <i class="fas fa-database" title="MongoDB"></i>
-  </div>
-</div>
-
-  </div>
-</section>
-<div class="line"></div>
-<!-- Projects Section -->
-<section id="projects" class="projects">
-  <h2>My Projects</h2>
-  <div class="project-grid">
-
-    <!-- Project 1 -->
-    <div class="project-card">
-      <img src="images/project1.jpg" alt="job portal website">
-      <div class="project-overlay">
-        <h3>Job Portal</h3>
-        <p>A full-stack job portal built with MERN stack where users can apply for jobs and employers can post jobs.</p>
-        <div class="tech-stack">
-          <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span>
+    <!-- Main Content Wrapper -->
+    <div class="main-wrapper">
+      <main class="content" id="home">
+        <div class="content-header">
+          <h1>Prakash Man</h1>
+          <a href="https://github.com/kaneki-op" target="_blank" rel="noopener noreferrer"
+            aria-label="Visit Prakash's GitHub profile"><i class="fa-brands fa-github hero-github-icon"></i></a>
         </div>
-        <div class="project-links">
-          <a href="https://github.com/kaneki-op/job-portal" target="_blank">GitHub</a>
-          <a href="https://job-portal-client-theta-five.vercel.app/" target="_blank">Live Demo</a>
+        <hr class="header-divider">
+        <h2 class="hero-title animate-on-scroll">Hi, I'm <span class="highlight">Prakash Man</span></h2>
+        <h3 class="hero-subtitle animate-on-scroll">Aspiring Full-Stack Developer | MCA Student | BCA Graduate | Problem
+          Solver <br> I love turning ideas into interactive, impactful projects - from concept to launch.</h3>
+
+        <div class="hero-ctas animate-on-scroll">
+          <a href="#contact" class="cta-btn primary">Get In Touch <i class="fa-solid fa-paper-plane"></i></a>
+          <a href="images/Fullstack_Resume.pdf" class="cta-btn secondary" download="Prakash_Man_Resume.pdf"
+            target="_blank" rel="noopener noreferrer">Download Resume <i class="fa-solid fa-file-arrow-down"></i></a>
         </div>
-      </div>
-    </div>
 
-    <!-- Project 2 -->
-    <div class="project-card">
-      <img src="images/project2.jpg" alt="E-commerce website">
-      <div class="project-overlay">
-        <h3>E-commerce Website</h3>
-        <p>A modern e-commerce site with authentication, product management, and Stripe integration.</p>
-        <div class="tech-stack">
-          <span>React</span><span>Node.js</span><span>MongoDB</span>
+        <div class="profile-img-container animate-on-scroll">
+          <img src="images/profile.webp" alt="Prakash Man" class="profile-img" />
         </div>
-        <div class="project-links">
-          <a href="https://github.com/kaneki-op/Ecom_MERN" target="_blank">GitHub</a>
+      </main>
+      <section class="about" id="about">
+        <div class="about-box animate-on-scroll">
+          <h2>About Me</h2>
+          <p>I’m a BCA graduate (Kristu Jayanti University, June 2026), currently pursuing an MCA at St. Joseph's
+            University, Bengaluru. Full stack developer who has shipped a production MERN application end to end —
+            including<br> real-time features,
+            geolocation-based verification, and a custom scoring engine — rather than just course projects. Comfortable
+            across
+            React, Node.js/Express, MongoDB, and Android (Kotlin).
+          </p>
+          <p>Beyond coding, I’m passionate about continuous learning and creativity — I see every project as an
+            opportunity
+            to grow and push my limits.
+            My goal is to build meaningful digital experiences that are not only functional but also user-friendly.
+          </p>
+          <p>
+            Outside of tech, I’m an active sports enthusiast. Playing sports keeps me disciplined, improves my teamwork,
+            and fuels the same drive I bring into coding projects.
+          </p>
+          <div class="skills">
+            <h2>Languages & Technologies</h2>
+            <br>
+            <div class="skills-list">
+              <i class="fab fa-html5" title="HTML5"></i>
+              <i class="fab fa-css3-alt" title="CSS3"></i>
+              <i class="fab fa-js" title="JavaScript"></i>
+              <i class="fab fa-react" title="React"></i>
+              <img src="https://www.svgrepo.com/show/374167/vite.svg" alt="Vite" title="Vite" class="icon">
+              <img src="https://www.svgrepo.com/show/374118/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" class="icon">
+              <i class="fab fa-node-js" title="Node.js"></i>
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" title="Express.js" class="icon">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" class="icon">
+              <i class="fas fa-database" title="SQL / Databases"></i>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" alt="Socket.io" title="Socket.io" class="icon">
+              <i class="fa-solid fa-key" title="JWT (JSON Web Token)"></i>
+              <img src="https://www.svgrepo.com/show/353566/cloudinary.svg" alt="Cloudinary" title="Cloudinary" class="icon">
+              <img src="https://cdn.worldvectorlogo.com/logos/postman.svg" alt="Postman" title="Postman" class="icon">
+              <i class="fab fa-npm" title="NPM"></i>
+              <i class="fab fa-python" title="Python"></i>
+              <i class="fab fa-git-alt" title="Git"></i>
+              <i class="fab fa-github" title="GitHub"></i>
+              <img src="images/vercel.svg" alt="Vercel" title="Vercel" class="icon">
+            </div>
+          </div>
+
         </div>
-      </div>
-    </div>
+      </section>
+      <!-- Projects Section -->
+      <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
 
-    <!-- Project 3 -->
-    <div class="project-card">
-      <img src="images/project3.jpg" alt="weather forecast webapp">
-      <div class="project-overlay">
-        <h3>Weather Forecast App</h3>
-        <p>A responsive weather app that fetches real-time weather data with geolocation support.</p>
-        <div class="tech-stack">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+          <!-- Project 1 -->
+          <div class="project-card animate-on-scroll">
+            <img src="images/gig.webp" alt="GigWork Event Staffing Platform" loading="lazy">
+            <div class="project-overlay">
+              <h3>GigWork</h3>
+              <p>An event staffing platform connecting event organizers with verified gig workers in Bangalore. Features
+                geofenced coordinates check-in/out, dynamic worker reliability scores, and real-time Socket.io
+                coordination
+                chats.</p>
+              <div class="tech-stack">
+                <span>React</span><span>Node.js</span><span>MongoDB</span><span>Tailwind
+                  CSS</span><span>Socket.io</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/kaneki-op/gigwork" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://gig-work-mu.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card animate-on-scroll">
+            <img src="images/project2.webp" alt="E-commerce website" loading="lazy">
+            <div class="project-overlay">
+              <h3>E-commerce Website</h3>
+              <p>A modern e-commerce site with authentication, product management, and Stripe integration.</p>
+              <div class="tech-stack">
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/kaneki-op/Ecom_MERN" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card animate-on-scroll">
+            <img src="images/project3.webp" alt="weather forecast webapp" loading="lazy">
+            <div class="project-overlay">
+              <h3>Weather Forecast App</h3>
+              <p>A responsive weather app that fetches real-time weather data with geolocation support.</p>
+              <div class="tech-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/kaneki-op/wefo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://kaneki-op.github.io/wefo/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card animate-on-scroll">
+            <img src="images/project4.webp" alt="Custom Unix Shell" loading="lazy">
+            <div class="project-overlay">
+              <h3>Custom Unix Shell</h3>
+              <p>A POSIX-compliant command-line shell interpreter built in JavaScript (Node.js) supporting interactive
+                input, shell builtins (cd, echo, pwd, type), and system process execution.</p>
+              <div class="tech-stack">
+                <span>Node.js</span><span>JavaScript</span><span>POSIX</span><span>CLI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/kaneki-op/codecrafters-shell-javascript" target="_blank"
+                  rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="project-links">
-          <a href="https://github.com/kaneki-op/wefo" target="_blank">GitHub</a>
-          <a href="https://kaneki-op.github.io/wefo/" target="_blank">Live Demo</a>
+      </section>
+      <!-- Certificates Section -->
+      <section id="certificate" class="certificates">
+        <h2>My Certificates</h2>
+        <div class="cert-grid">
+
+          <!-- Certificate 1 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/cert1.webp" alt="Certificate 1" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>Responsive Web Design</h3>
+                <p>FreeCodeCamp</p>
+                <p>2022</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 2 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/cert2.webp" alt="Certificate 2" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>MERN Stack Internship</h3>
+                <p>Codec Technologies India</p>
+                <p>2025</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 3 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/cert3.webp" alt="Certificate 3" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>Explore automation development with UiPath</h3>
+                <p>UiPath</p>
+                <p>2024</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 4 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/cert4.webp" alt="Certificate 4" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>SalesForce Administrator Explorer</h3>
+                <p>NASSCOM</p>
+                <p>2025</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 5 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/cert5.webp" alt="Certificate 5" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>Digital Engineering</h3>
+                <p>NASSCOM</p>
+                <p>2023</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 6 -->
+          <div class="cert-card animate-on-scroll">
+            <div class="cert-inner">
+              <div class="cert-front">
+                <img src="images/Python_cert.webp" alt="Certificate 6" loading="lazy">
+              </div>
+              <div class="cert-back">
+                <h3>The Joy of Computing using Python</h3>
+                <p>NPTEL</p>
+                <p>2025</p>
+              </div>
+            </div>
+          </div>
+
         </div>
-      </div>
-    </div>
+      </section>
 
-    <!-- Project 4 -->
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <div class="chat-container animate-on-scroll">
+          <!-- Mailto form -->
+          <form action="mailto:doingfun0.0@gmail.com" method="POST" enctype="text/plain" target="_blank">
 
-    <div class="project-card">
-      <img src="images/project4.jpg" alt="anime blog">
-      <div class="project-overlay">
-        <h3>Anime Inspiration Blog</h3>
-        <p>A personal blog that dives into the stories behind iconic anime characters—Naruto, Ken Kaneki, Itachi, and more—sharing life lessons of perseverance, growth, and resilience.</p>
-        <div class="tech-stack">
-          <span>HTML</span><span>CSS</span>
+            <!-- Bubble 1 -->
+            <div class="bubble left">Hey, what’s your name?</div>
+            <div class="bubble right input">
+              <input type="text" name="Name" placeholder="Enter your name" required>
+            </div>
+
+            <!-- Bubble 2 -->
+            <div class="bubble left">Cool! What’s your email?</div>
+            <div class="bubble right input">
+              <input type="email" name="Email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Bubble 3 -->
+            <div class="bubble left">And your message?</div>
+            <div class="bubble right input">
+              <textarea name="Message" placeholder="Type your message..." required></textarea>
+            </div>
+
+            <!-- Send Button -->
+            <div class="bubble right input">
+              <button type="submit">Send</button>
+            </div>
+
+          </form>
         </div>
-        <div class="project-links">
-          <a href="https://github.com/kaneki-op/Anime-blog" target="_blank">GitHub</a>
-          <a href="https://kaneki-op.github.io/Anime-blog/" target="_blank">Live Demo</a>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-text">
+          <span class="typewriter">
+            Built with <span class="heart"> ❤️ </span> by Prakash
+          </span>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="line"></div>
-<!-- Certificates Section -->
-<section id="certificate" class="certificates">
-  <h2>My Certificates</h2>
-  <div class="cert-grid">
-    
-    <!-- Certificate 1 -->
-    <div class="cert-card">
-      <div class="cert-inner">
-        <div class="cert-front">
-          <img src="images/cert1.jpg" alt="Certificate 1">
+
+        <!-- Social Icons -->
+        <div class="footer-socials">
+          <a href="https://github.com/kaneki-op" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/prakash-man/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn Profile">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:doingfun0.0@gmail.com" aria-label="Send Email">
+            <i class="fas fa-envelope"></i>
+          </a>
         </div>
-        <div class="cert-back">
-          <h3>Responsive Web Design</h3>
-          <p>FreeCodeCamp</p>
-          <p>2022</p>
-        </div>
-      </div>
-    </div>
 
-    <!-- Certificate 2 -->
-    <div class="cert-card">
-      <div class="cert-inner">
-        <div class="cert-front">
-          <img src="images/cert2.jpg" alt="Certificate 2">
-        </div>
-        <div class="cert-back">
-          <h3>MERN Stack Internship</h3>
-          <p>Codec Technologies India</p>
-          <p>2025</p>
-        </div>
-      </div>
-    </div>
+        <p class="footer-copy">© 2025 Prakash. All rights reserved.</p>
+      </footer>
 
-    <!-- Certificate 3 -->
-    <div class="cert-card">
-      <div class="cert-inner">
-        <div class="cert-front">
-          <img src="images/cert3.jpg" alt="Certificate 3">
-        </div>
-        <div class="cert-back">
-          <h3>Explore automation development with UiPath</h3>
-          <p>UiPath</p>
-          <p>2024</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Certificate 4 -->
-    <div class="cert-card">
-      <div class="cert-inner">
-        <div class="cert-front">
-          <img src="images/cert4.jpg" alt="Certificate 4">
-        </div>
-        <div class="cert-back">
-          <h3>SalesForce Administrator Explorer</h3>
-          <p>NASSCOM</p>
-          <p>2025</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Certificate 4 -->
-    <div class="cert-card">
-      <div class="cert-inner">
-        <div class="cert-front">
-          <img src="images/cert5.jpg" alt="Certificate 5">
-        </div>
-        <div class="cert-back">
-          <h3>Digital Engineering</h3>
-          <p>NASSCOM</p>
-          <p>2023</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<br>
-<div class="line"></div>
-<!-- Contact Section -->
-<section id="contact" class="contact">
-  <h2>Contact Me</h2>
-  <div class="chat-container">
-    <!-- Mailto form -->
-    <form action="mailto:doingfun0.0@gmail.com" method="POST" enctype="text/plain" target="_blank">
-
-      <!-- Bubble 1 -->
-      <div class="bubble left">Hey, what’s your name?</div>
-      <div class="bubble right input">
-        <input type="text" name="Name" placeholder="Enter your name" required>
-      </div>
-
-      <!-- Bubble 2 -->
-      <div class="bubble left">Cool! What’s your email?</div>
-      <div class="bubble right input">
-        <input type="email" name="Email" placeholder="Enter your email" required>
-      </div>
-
-      <!-- Bubble 3 -->
-      <div class="bubble left">And your message?</div>
-      <div class="bubble right input">
-        <textarea name="Message" placeholder="Type your message..." required></textarea>
-      </div>
-
-      <!-- Send Button -->
-      <div class="bubble right input">
-        <button type="submit">Send</button>
-      </div>
-
-    </form>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-  <div class="footer-text">
-    <span class="typewriter">
-      Built with <span class="heart"> ❤️ </span> by Prakash
-    </span>
-  </div>
-
-  <!-- Social Icons -->
-<div class="footer-socials">
-  <a href="https://github.com/kaneki-op" target="_blank">
-    <i class="fab fa-github"></i>
-  </a>
-  <a href="https://www.linkedin.com/in/prakash-man/" target="_blank">
-    <i class="fab fa-linkedin"></i>
-  </a>
-  <a href="mailto:doingfun0.0@gmail.com" target="_blank">
-    <i class="fas fa-envelope"></i>
-  </a>
-</div>
-
-  <p class="footer-copy">© 2025 Prakash. All rights reserved.</p>
-</footer>
-
-
-
+    </div> <!-- Close main-wrapper -->
+  </div> <!-- Close container -->
+  <script src="script.js"></script>
 </body>
+
 </html>

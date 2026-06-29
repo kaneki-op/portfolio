@@ -51,6 +51,7 @@ body {
   pointer-events: none;
   opacity: 0.6;
   animation: pulse-glow 15s infinite alternate ease-in-out;
+  will-change: transform;
 }
 
 .orb-1 {
@@ -998,11 +999,32 @@ form {
   }
 
   .project-card {
-    height: 280px;
+    height: 330px;
   }
 
   .project-overlay {
     padding: 20px;
+    overflow-y: auto;
+  }
+
+  .project-overlay h3 {
+    font-size: 1.3rem;
+  }
+
+  .project-overlay p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .tech-stack {
+    margin-bottom: 15px;
+    gap: 6px;
+  }
+
+  .tech-stack span {
+    font-size: 0.7rem;
+    padding: 3px 8px;
   }
 
   .cert-grid {
